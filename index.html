@@ -1,20 +1,831 @@
-<div>
-  <!-- Clase Travel Talk -->
-  <img src="Solcito/assets/images/traveltalk.webp" alt="Travel Talk" />
-
-  <!-- Clase Writing Workshop -->
-  <img src="Solcito/assets/images/writing600.jpg" alt="Writing Workshop" />
-
-  <!-- Clase Ser y Estar -->
-  <img src="Solcito/assets/images/shakespeare-688.png" alt="Ser y Estar" />
-  <img src="Solcito/assets/images/sounds600.jpg" alt="Ser y Estar" />
-
-  <!-- Clase Sounds and Songs - Coming Soon -->
-  <img src="Solcito/assets/images/sounds600.jpg" alt="Sounds and Songs Coming Soon" />
-
-  <!-- Foto Meetings (antes Business Spanish) -->
-  <img src="Solcito/assets/images/Meetings.jpg" alt="Meetings" />
-
-  <!-- Clase Tener con fondo verde brillante (actualizado) -->
-  <img src="Solcito/assets/images/nuevatener.png" alt="Tener" />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latino Lighthouse | Spanish Academy for Expats & Professionals</title>
+<meta name="description" content="Your guiding light to confident Spanish. Private lessons, courses from beginner to proficiency, masterclasses and free cultural encounters with qualified native teachers.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@700&display=swap');
+body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background:#f8fafc; color:#1e293b; }
+html { scroll-behavior: smooth; }
+button, [role="button"] { cursor: pointer; }
+.heading-serif { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; line-height: 1.1; }
+.nav-link { transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1); }
+.nav-link:hover { color: #EA1E1D; transform: translateY(-1px); }
+.class-card { transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+.class-card:hover { transform: translateY(-8px); box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1); }
+.offer-card { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+.offer-card:hover { transform: translateY(-4px); box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1); }
+.teacher-card { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+.teacher-card:hover { transform: translateY(-6px); }
+.lang-btn { transition: all 0.2s ease; }
+.lang-btn.active { background-color: #1B691E; color: white; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); }
+.hero-bg {
+background-image: linear-gradient(rgba(15, 23, 42, 0.25), rgba(15, 23, 42, 0.40)), url('assets/images/HERO-1920.jpg');
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+}
+.nav-scrolled {
+box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.05), 0 4px 6px -4px rgb(0 0 0 / 0.05);
+background-color: rgba(255,255,255,0.95);
+backdrop-filter: blur(12px);
+}
+#offer, #courses, #culture, #masterclasses, #conversation, #about, #team, #test,
+#private-lessons, #spanish-from-scratch, #spanisch-anfaenger, #espagnol-debutants,
+#a2-elementary, #b1-intermediate, #b2-upper-intermediate, #c1-advanced, #c2-proficiency,
+#integrate-with-confidence, #spanish-for-work, #business-spanish, #subjunctive-latin-music,
+#preterite-imperfect, #tango-your-spanish, #spanish-idioms, #spanish-across-borders,
+#por-vs-para, #ser-or-estar, #weather-meteorology, #speaking-about-future, #direct-indirect-pronouns,
+#mindfulness, #harry-potter, #sports-outdoor, #winter-vacations, #seaside-chat, #car-rental,
+#travel-talk, #lord-of-the-rings, #love-celebrations, #converse-hispanic, #cinema-together,
+#writing-workshop, #sounds-songs, #tener { scroll-margin-top: 128px; }
+</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+<div class="hidden bg-emerald-100 text-emerald-700 bg-teal-100 text-teal-700 bg-amber-100 text-amber-700 bg-orange-100 text-orange-700 bg-rose-100 text-rose-700 bg-violet-100 text-violet-700 !border-emerald-700 !bg-emerald-50 !text-emerald-700"></div>
+<!-- NAVBAR -->
+<nav id="navbar" class="sticky top-0 z-50 bg-white border-b border-slate-100 transition-all">
+<div class="max-w-screen-2xl mx-auto">
+<div class="px-6 md:px-8 py-3 flex items-center justify-between gap-4">
+<!-- Logo -->
+<div class="flex items-center gap-x-3 shrink-0">
+<div class="w-11 h-11 bg-gradient-to-br from-[#EA1E1D] via-[#8E44AD] to-[#1B691E] rounded-2xl flex items-center justify-center shadow-inner">
+<i class="fa-solid fa-lightbulb text-white text-3xl"></i>
 </div>
+<div>
+<div class="font-bold text-2xl tracking-tighter text-slate-900">Latino Lighthouse</div>
+<div class="text-xs sm:text-sm font-medium text-slate-800 tracking-wide leading-snug mt-0.5" data-i18n="brand_sub">Online Spanish Academy • Global Community • Latin Culture</div>
+</div>
+</div>
+<div class="flex items-center gap-x-3">
+<!-- Language Switcher -->
+<div class="flex items-center bg-slate-100 rounded-3xl p-1 text-sm font-semibold">
+<button onclick="switchLanguage('en')" id="btn-en"
+class="lang-btn active px-4 py-1.5 rounded-3xl text-xs tracking-wider">EN</button>
+<button onclick="switchLanguage('es')" id="btn-es"
+class="lang-btn px-4 py-1.5 rounded-3xl text-xs tracking-wider text-slate-600">ES</button>
+</div>
+<!-- CTA -->
+<a href="#test"
+class="hidden md:flex items-center gap-x-2 bg-[#1B691E] hover:bg-emerald-800 transition-colors text-white text-sm font-semibold px-5 py-2.5 rounded-2xl shadow-lg shadow-emerald-900/20" data-i18n="nav_cta">
+Take the free test
+</a>
+<!-- Mobile menu -->
+<button class="lg:hidden w-10 h-10 flex items-center justify-center text-slate-600" onclick="toggleMobileMenu()">
+<i class="fa-solid fa-bars text-xl"></i>
+</button>
+</div>
+</div>
+<!-- Section menu: full line, without "What We Offer" -->
+<div class="hidden lg:flex items-center justify-between gap-x-4 px-8 pb-3 text-sm font-medium">
+<a href="#courses" class="nav-link text-slate-600 hover:text-slate-900 whitespace-nowrap" data-i18n="nav_courses">Courses & Workshops</a>
+<a href="#culture" class="nav-link text-slate-600 hover:text-slate-900 whitespace-nowrap" data-i18n="nav_culture">Latin Culture</a>
+<a href="#masterclasses" class="nav-link text-slate-600 hover:text-slate-900 whitespace-nowrap" data-i18n="nav_master">Masterclasses</a>
+<a href="#conversation" class="nav-link text-slate-600 hover:text-slate-900 whitespace-nowrap" data-i18n="nav_conversation">Conversation</a>
+<a href="#about" class="nav-link text-slate-600 hover:text-slate-900 whitespace-nowrap" data-i18n="nav_about">About Me</a>
+<a href="#team" class="nav-link text-slate-600 hover:text-slate-900 whitespace-nowrap" data-i18n="nav_team">Our Teachers</a>
+<a href="#test" class="nav-link text-slate-600 hover:text-slate-900 whitespace-nowrap" data-i18n="nav_test">Level Test</a>
+</div>
+</div>
+</div>
+</nav>
+<!-- HERO -->
+<section id="hero" class="hero-bg min-h-[100dvh] flex items-center relative">
+<div class="max-w-screen-2xl mx-auto px-6 md:px-8 pt-16 pb-20">
+<div class="max-w-2xl bg-black/25 backdrop-blur-lg rounded-3xl p-8 md:p-10 border border-white/10 shadow-2xl">
+<h1 data-i18n="hero_title"
+class="text-5xl md:text-6xl lg:text-6xl font-bold tracking-tighter text-white leading-[0.95] mb-6">
+Your guiding light<br>
+<span class="text-amber-200">to Spanish that flows</span>
+</h1>
+<p data-i18n="hero_sub"
+class="max-w-lg text-lg md:text-xl text-white/90 font-light tracking-tight mb-8 leading-relaxed">
+Have you studied Spanish but feel like you’re losing it?<br>
+Latino Lighthouse is your warm, professional space to practice with purpose, connect with people like you, and finally use the language in real life.
+</p>
+<div class="flex flex-col sm:flex-row gap-4 mb-9">
+<a href="#offer"
+class="group inline-flex items-center justify-center gap-x-3 bg-white text-slate-900 hover:bg-amber-50 font-semibold px-8 py-4 rounded-2xl text-base shadow-xl transition-all active:scale-[0.985]">
+<span data-i18n="hero_cta1">Explore our offerings</span>
+<i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+</a>
+</div>
+</div>
+</div>
+<div class="absolute bottom-8 left-1/2 -translate-x-1/2 hidden md:block">
+<div class="flex flex-col items-center text-white/60 text-xs tracking-widest">
+<span>SCROLL TO BEGIN</span>
+<i class="fa-solid fa-chevron-down mt-1 animate-bounce"></i>
+</div>
+</div>
+</section>
+<!-- WHAT WE OFFER -->
+<section id="offer" class="max-w-screen-2xl mx-auto px-6 md:px-8 pt-20 pb-16">
+<div class="text-center mb-14">
+<div class="inline-block px-4 py-1.5 bg-emerald-100 text-emerald-700 text-xs font-bold tracking-[2.5px] rounded-3xl mb-4" data-i18n="offer_kicker">
+EVERYTHING YOU NEED
+</div>
+<h2 data-i18n="offer_title" class="text-4xl md:text-5xl font-bold tracking-tighter heading-serif text-slate-900 mb-5">
+What We Offer at Latino Lighthouse
+</h2>
+<p data-i18n="offer_sub" class="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-slate-600 leading-relaxed">
+Choose the path that fits your life and goals.<br>
+Every offering is designed to take you from understanding Spanish to speaking it with ease and joy.
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+<a href="#courses" class="offer-card bg-white border border-slate-100 rounded-3xl p-7 flex gap-5 no-underline text-inherit">
+<div class="w-12 h-12 flex-shrink-0 bg-emerald-100 text-emerald-700 rounded-2xl flex items-center justify-center">
+<i class="fa-solid fa-user text-xl"></i>
+</div>
+<div>
+<h3 class="font-bold text-xl tracking-tight mb-1" data-i18n="offer_1_title">Private Classes</h3>
+<p class="text-slate-600 text-[15px] leading-relaxed" data-i18n="offer_1_desc">One-to-one with qualified native teachers. Personalized to your goals and schedule.</p>
+</div>
+</a>
+<a href="#courses" class="offer-card bg-white border border-slate-100 rounded-3xl p-7 flex gap-5 no-underline text-inherit">
+<div class="w-12 h-12 flex-shrink-0 bg-[#FF6B35] text-white rounded-2xl flex items-center justify-center">
+<i class="fa-solid fa-layer-group text-xl"></i>
+</div>
+<div>
+<h3 class="font-bold text-xl tracking-tight mb-1" data-i18n="offer_2_title">Courses by Level A1–C2</h3>
+<p class="text-slate-600 text-[15px] leading-relaxed" data-i18n="offer_2_desc">Structured programs from beginner to proficiency. Small groups, from one student.</p>
+</div>
+</a>
+<a href="#courses" class="offer-card bg-white border border-slate-100 rounded-3xl p-7 flex gap-5 no-underline text-inherit">
+<div class="w-12 h-12 flex-shrink-0 bg-[#1A5276] text-white rounded-2xl flex items-center justify-center">
+<i class="fa-solid fa-briefcase text-xl"></i>
+</div>
+<div>
+<h3 class="font-bold text-xl tracking-tight mb-1" data-i18n="offer_3_title">Business Spanish</h3>
+<p class="text-slate-600 text-[15px] leading-relaxed" data-i18n="offer_3_desc">Live classes with a certified teacher and lawyer, or self-study for busy professionals.</p>
+</div>
+</a>
+<a href="#courses" class="offer-card bg-white border border-slate-100 rounded-3xl p-7 flex gap-5 no-underline text-inherit">
+<div class="w-12 h-12 flex-shrink-0 bg-[#FF8A65] text-white rounded-2xl flex items-center justify-center">
+<i class="fa-solid fa-plane text-xl"></i>
+</div>
+<div>
+<h3 class="font-bold text-xl tracking-tight mb-1" data-i18n="offer_4_title">Spanish for Tourism & Migration</h3>
+<p class="text-slate-600 text-[15px] leading-relaxed" data-i18n="offer_4_desc">Practical language training for traveling or moving to a Spanish-speaking country. Real-life situations.</p>
+</div>
+</a>
+<a href="#courses" class="offer-card bg-white border border-slate-100 rounded-3xl p-7 flex gap-5 no-underline text-inherit">
+<div class="w-12 h-12 flex-shrink-0 bg-[#8E44AD] text-white rounded-2xl flex items-center justify-center">
+<i class="fa-solid fa-music text-xl"></i>
+</div>
+<div>
+<h3 class="font-bold text-xl tracking-tight mb-1" data-i18n="offer_5_title">One-of-a-kind Workshops</h3>
+<p class="text-slate-600 text-[15px] leading-relaxed" data-i18n="offer_5_desc">The Matrix for past tenses, Latin music for the subjunctive, tango for Argentine Spanish.</p>
+</div>
+</a>
+<a href="#culture" class="offer-card bg-white border border-slate-100 rounded-3xl p-7 flex gap-5 no-underline text-inherit">
+<div class="w-12 h-12 flex-shrink-0 bg-[#1B691E] text-white rounded-2xl flex items-center justify-center">
+<i class="fa-solid fa-film text-xl"></i>
+</div>
+<div>
+<h3 class="font-bold text-xl tracking-tight mb-1" data-i18n="offer_6_title">Cinema Together</h3>
+<p class="text-slate-600 text-[15px] leading-relaxed" data-i18n="offer_6_desc">Watch Spanish films online, laugh, debate, and pick up real colloquial expressions. Free sessions.</p>
+</div>
+</a>
+<a href="#culture" class="offer-card bg-white border border-slate-100 rounded-3xl p-7 flex gap-5 no-underline text-inherit">
+<div class="w-12 h-12 flex-shrink-0 bg-[#F7DC6F] text-slate-800 rounded-2xl flex items-center justify-center">
+<i class="fa-solid fa-earth-americas text-xl"></i>
+</div>
+<div>
+<h3 class="font-bold text-xl tracking-tight mb-1" data-i18n="offer_7_title">Converse Hispanic</h3>
+<p class="text-slate-600 text-[15px] leading-relaxed" data-i18n="offer_7_desc">Country-by-country conversations about life, customs, and Latin American culture.</p>
+</div>
+</a>
+<a href="#culture" class="offer-card bg-white border border-slate-100 rounded-3xl p-7 flex gap-5 no-underline text-inherit">
+<div class="w-12 h-12 flex-shrink-0 bg-[#00CEC9] text-white rounded-2xl flex items-center justify-center">
+<i class="fa-solid fa-comment-dots text-xl"></i>
+</div>
+<div>
+<h3 class="font-bold text-xl tracking-tight mb-1" data-i18n="offer_8_title">Idioms & Borders</h3>
+<p class="text-slate-600 text-[15px] leading-relaxed" data-i18n="offer_8_desc">Spanish idioms, regional flavors, and cultural deep-dives that make the language come alive. Free.</p>
+</div>
+</a>
+</div>
+</section>
+<!-- COURSES -->
+<section id="courses" class="bg-white border-t border-slate-100 py-16">
+<div class="max-w-screen-2xl mx-auto px-6 md:px-8">
+<div class="text-center mb-12">
+<div class="inline-block px-4 py-1.5 bg-emerald-100 text-emerald-700 text-xs font-bold tracking-[2.5px] rounded-3xl mb-4">COURSES & WORKSHOPS</div>
+<h2 class="text-4xl md:text-5xl font-bold tracking-tighter heading-serif text-slate-900">Structured Paths for Real Progress</h2>
+<p class="mt-4 max-w-2xl mx-auto text-lg text-slate-600">From absolute beginner to professional proficiency. Small groups that start with just one student.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="private-lessons">
+<img src="assets/images/PRIVATE688.jpg" alt="Private Classes" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Private Classes</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">One-to-One</span>
+<p class="text-xs text-slate-500 mb-auto">Personalized • Any level • Flexible schedule</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/private-classes', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="spanish-from-scratch">
+<img src="assets/images/A2688.png" alt="Spanish from Scratch" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Spanish from Scratch</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Absolute Beginners</span>
+<p class="text-xs text-slate-500 mb-auto">A1 Level | Start from zero</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/spanish-from-scratch', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="spanisch-anfaenger">
+<img src="assets/images/germanosA1.png" alt="Spanisch für Anfänger" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Spanisch für Anfänger</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">German Speakers</span>
+<p class="text-xs text-slate-500 mb-auto">A1 Level | Für Anfänger</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/spanisch-fur-anfanger', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="espagnol-debutants">
+<img src="assets/images/francesesA1.png" alt="Espagnol pour Débutants" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Espagnol pour Débutants</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">French Speakers</span>
+<p class="text-xs text-slate-500 mb-auto">A1 Level | Pour débutants</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/espagnol-pour-debutants', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="a2-elementary">
+<img src="assets/images/A2688.png" alt="A2 Elementary" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">A2 Elementary</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Build Foundations</span>
+<p class="text-xs text-slate-500 mb-auto">A2 Level | 4-Part Immersion</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/a2-elementary', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="b1-intermediate">
+<img src="assets/images/B1688.png" alt="B1 Intermediate" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">B1 Intermediate</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Gain Fluency</span>
+<p class="text-xs text-slate-500 mb-auto">B1 Level | 4-Part Immersion</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/b1-intermediate', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="b2-upper-intermediate">
+<img src="assets/images/B2688.png" alt="B2 Upper Intermediate" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">B2 Upper Intermediate</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Express with Nuance</span>
+<p class="text-xs text-slate-500 mb-auto">B2 Level | 4-Part Immersion</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/b2-upper-intermediate', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="c1-advanced">
+<img src="assets/images/C1688.png" alt="C1 Advanced" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">C1 Advanced</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Master the Language</span>
+<p class="text-xs text-slate-500 mb-auto">C1 Level | 4-Part Immersion</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/c1-advanced', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="c2-proficiency">
+<img src="assets/images/C2688.png" alt="C2 Proficiency" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">C2 Proficiency</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Near-Native Fluency</span>
+<p class="text-xs text-slate-500 mb-auto">C2 Level | 4-Part Immersion</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/c2-proficiency', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="integrate-with-confidence">
+<img src="assets/images/Expats-688.jpg" alt="Integrate with Confidence" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Integrate with Confidence</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Expats & Digital Nomads</span>
+<p class="text-xs text-slate-500 mb-auto">A2-B1 Level | 4-Part Immersion</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/expats-and-digital-nomads', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="spanish-for-work">
+<img src="assets/images/work2-688.jpg" alt="Spanish for Work" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Spanish for Work</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Tailored Professional Guidance</span>
+<p class="text-xs text-slate-500 mb-auto">B1-C1 Level | 4-Part Immersion</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/b2-upper-intermediate-and-business', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="business-spanish">
+<img src="assets/images/MEETINGS .jpg" alt="Meetings / Business Spanish" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Business Spanish / Meetings</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Self-Study Course for Professionals</span>
+<p class="text-xs text-slate-500 mb-auto">B1-C1 level | Self-paced</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/business-spanish-self-study', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="subjunctive-latin-music">
+<img src="assets/images/subju1-688.jpg" alt="Subjunctive with Latin Music" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Subjunctive with Latin Music</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Learn Through Songs</span>
+<p class="text-xs text-slate-500 mb-auto">B1-C1 Level | 4-Part Immersion</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/subjunctive-with-latin-music', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="preterite-imperfect">
+<img src="assets/images/Matrix-688.png" alt="Preterite vs Imperfect" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Preterite vs Imperfect</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">The Matrix Method</span>
+<p class="text-xs text-slate-500 mb-auto">A2-B2 Level | 4-Part Immersion</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/preterite-vs-imperfect-the-matrix', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="tango-your-spanish">
+<img src="assets/images/lau.argen-688.jpg" alt="Tango Your Spanish" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Tango Your Spanish</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Music, Idioms & Argentine Culture</span>
+<p class="text-xs text-slate-500 mb-auto">A2-B1 Level | 4-Part Immersion</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/tango-your-spanish', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="writing-workshop">
+<img src="assets/images/writing600.jpg" alt="Writing Workshop" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Writing Workshop</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Taller de escritura</span>
+<p class="text-xs text-slate-500 mb-auto">A2/C2</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/writing-practice', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- LATIN CULTURE AND FREE ENCOUNTERS -->
+<section id="culture" class="bg-slate-50 border-t border-slate-100 py-16">
+<div class="max-w-screen-2xl mx-auto px-6 md:px-8">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-y-4 mb-10">
+<div>
+<div class="inline-block px-4 py-1.5 bg-emerald-100 text-emerald-700 text-xs font-bold tracking-[2.5px] rounded-3xl mb-4" data-i18n="culture_kicker">100% FREE</div>
+<h2 data-i18n="culture_title" class="text-4xl md:text-5xl font-bold tracking-tighter heading-serif text-slate-900">Latin Culture and Free Encounters</h2>
+</div>
+<p data-i18n="culture_sub" class="max-w-md text-slate-600">Films, countries, idioms and the Spanish of every border. Join us and practice for free.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="cinema-together">
+<img src="assets/images/cine-688.jpg" alt="Cinema Together" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Cinema Together</h4>
+<span class="inline-block bg-emerald-100 text-emerald-700 text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Free Online Film Club</span>
+<p class="text-xs text-slate-500 mb-auto">All levels • Free</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/cinema-together', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span>See dates →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="converse-hispanic">
+<img src="assets/images/Converse-hispanic.jpg" alt="Converse Hispanic" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Converse Hispanic</h4>
+<span class="inline-block bg-emerald-100 text-emerald-700 text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Country by Country</span>
+<p class="text-xs text-slate-500 mb-auto">All levels • Free</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/converse-hispanic', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span>See dates →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="spanish-idioms">
+<img src="assets/images/idioms-688.jpg" alt="Spanish Idioms" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Spanish Idioms</h4>
+<span class="inline-block bg-emerald-100 text-emerald-700 text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Real Expressions</span>
+<p class="text-xs text-slate-500 mb-auto">A2+ • Free</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/spanish-idioms', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span>See dates →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="spanish-across-borders">
+<img src="assets/images/Borders-688.jpg" alt="Spanish Across Borders" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Spanish Across Borders</h4>
+<span class="inline-block bg-emerald-100 text-emerald-700 text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Regional Differences</span>
+<p class="text-xs text-slate-500 mb-auto">All levels • Free</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/spanish-across-borders', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span>See dates →</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- MASTERCLASSES -->
+<section id="masterclasses" class="bg-white border-t border-slate-100 py-16">
+<div class="max-w-screen-2xl mx-auto px-6 md:px-8">
+<div class="text-center mb-12">
+<div class="inline-block px-4 py-1.5 bg-amber-100 text-amber-700 text-xs font-bold tracking-[2.5px] rounded-3xl mb-4">MASTERCLASSES</div>
+<h2 class="text-4xl md:text-5xl font-bold tracking-tighter heading-serif text-slate-900">Deep Dives into Key Topics</h2>
+<p class="mt-4 max-w-2xl mx-auto text-lg text-slate-600">Focused sessions to master the structures that make the biggest difference.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="por-vs-para">
+<img src="assets/images/por-688.jpg" alt="POR VS PARA" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">POR VS PARA</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Master this Classical Challenge!</span>
+<p class="text-xs text-slate-500 mb-auto">A2-C1 Level | 90 min</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/por-vs-para', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="ser-or-estar">
+<img src="assets/images/shakespeare-688.png" alt="SER or ESTAR" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">SER or ESTAR?</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">The Ultimate Spanish Verb Dilemma</span>
+<p class="text-xs text-slate-500 mb-auto">All levels Welcome | 1 hour</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/ser-or-estar', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="tener">
+<img src="assets/images/nuevatener.png" alt="TENER" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">TENER</h4>
+<span class="inline-block bg-slate-200 text-slate-700 text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Master it from the start.</span>
+<p class="text-xs text-slate-500 mb-auto">A1 A2</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/tener', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="weather-meteorology">
+<img src="assets/images/clima-688.jpg" alt="Weather and Meteorology" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Weather and Meteorology</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Talk about it Like a Local</span>
+<p class="text-xs text-slate-500 mb-auto">A2-B1 Level | 1 hour</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/weather-and-meteorology', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="speaking-about-future">
+<img src="assets/images/futuro-688.jpg" alt="Speaking about the Future" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Speaking about the Future</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Plans, Predictions & Possibilities</span>
+<p class="text-xs text-slate-500 mb-auto">A2-B2 Level | 1 hour</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/speaking-about-the-future', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="direct-indirect-pronouns">
+<img src="assets/images/pronombres-688.jpg" alt="Direct & Indirect Pronouns" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Direct & Indirect Pronouns</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Make Your Sentences Flow</span>
+<p class="text-xs text-slate-500 mb-auto">A2-B2 Level | 1 hour</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/direct-and-indirect-pronouns', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CONVERSATION -->
+<section id="conversation" class="bg-slate-50 border-t border-b border-slate-100 py-16">
+<div class="max-w-screen-2xl mx-auto px-6 md:px-8">
+<div class="text-center mb-12">
+<div class="inline-block px-4 py-1.5 bg-teal-100 text-teal-700 text-xs font-bold tracking-[2.5px] rounded-3xl mb-4">CONVERSATION CLUBS</div>
+<h2 class="text-4xl md:text-5xl font-bold tracking-tighter heading-serif text-slate-900">Real Talk on Real Topics</h2>
+<p data-i18n="conv_sub" class="mt-4 max-w-2xl mx-auto text-lg text-slate-600">Guided practice on real topics, from wellness and travel to literature.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="mindfulness">
+<img src="assets/images/mindfulness-688.jpg" alt="Mindfulness in Spanish" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Mindfulness in Spanish</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Calm Your Mind, Grow Your Spanish</span>
+<p class="text-xs text-slate-500 mb-auto">All levels | 1 hour</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/mindfulness-in-spanish', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="harry-potter">
+<img src="assets/images/Potter-688.jpg" alt="Harry Potter Spanish Club" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Harry Potter Spanish Club</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Magic, Vocabulary & Conversation</span>
+<p class="text-xs text-slate-500 mb-auto">A2-B2 Level | 4-Part Immersion</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/harry-potter-spanish-club', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="sports-outdoor">
+<img src="assets/images/aire-libre-688.jpg" alt="Sports & Outdoor Activities" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Sports & Outdoor Activities</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Move, Talk, Connect</span>
+<p class="text-xs text-slate-500 mb-auto">A2-B1 Level | 1 hour</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/sports-and-outdoor-activities', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="winter-vacations">
+<img src="assets/images/invierno-688.jpg" alt="Winter Vacations" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Winter Vacations</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Talk about Trips & Holidays</span>
+<p class="text-xs text-slate-500 mb-auto">A2-B1 Level | 1 hour</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/winter-vacations', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="seaside-chat">
+<img src="assets/images/playa-688.jpg" alt="Seaside Chat" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Seaside Chat</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Beach, Summer & Relaxation</span>
+<p class="text-xs text-slate-500 mb-auto">A2-B1 Level | 1 hour</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/seaside-chat', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="car-rental">
+<img src="assets/images/car-688.jpg" alt="Car Rental & Mechanic Services" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Car Rental & Mechanic Services</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Essential Vocabulary for the Road</span>
+<p class="text-xs text-slate-500 mb-auto">A2-B2 Level | 1 hour</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/car-rental-and-mechanic-services', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="travel-talk">
+<img src="assets/images/traveltalk..webp" alt="Travel Talk" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Travel Talk</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Prepare a Trip and Give Recommendations</span>
+<p class="text-xs text-slate-500 mb-auto">A2-B1 Level | 1 hour</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/preparar-un-viaje-y-recomendar', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="lord-of-the-rings">
+<img src="assets/images/TheRing-688.jpg" alt="The Lord of the Rings" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">The Lord of the Rings</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Epic conversations in Middle-earth</span>
+<p class="text-xs text-slate-500 mb-auto">A2-B2 Level | 4-Part Immersion</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/the-lord-of-the-rings-4-part-spanish-immersion', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="love-celebrations">
+<img src="assets/images/dating-688.jpg" alt="Love & Celebrations" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Love & Celebrations</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Romantic Vocabulary and Festive Traditions</span>
+<p class="text-xs text-slate-500 mb-auto">A2-B1 Level | 1 hour</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/dating-love-and-celebrations', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+<div class="class-card bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col" id="sounds-songs">
+<img src="assets/images/sounds600.jpg" alt="Sounds & Songs Workshop" class="w-full aspect-[688/460] object-cover">
+<div class="p-5 flex-1 flex flex-col">
+<h4 class="font-bold text-[17px] tracking-tight leading-tight mb-3 text-slate-900">Sounds & Songs Workshop</h4>
+<span class="inline-block bg-[#FF6B35] text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-3 w-fit">Juegos de sonidos y canciones</span>
+<p class="text-xs text-slate-500 mb-auto">¡Anímate a jugar!</p>
+<button onclick="window.open('https://tidycal.com/spanish-conversation-club/sounds-and-songs', '_blank')"
+class="mt-4 w-full py-3 bg-[#1B691E] hover:bg-emerald-800 active:bg-emerald-900 transition text-white text-sm font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+<span data-i18n="btn_book">See dates & price →</span>
+</button>
+</div>
+</div>
+</div>
+<div class="text-center mt-10">
+<p class="text-sm text-slate-500" data-i18n="classes_footnote">Can't find what you're looking for? <a href="#test" class="text-emerald-700 font-semibold hover:underline">Take the free level test</a> and we'll recommend the perfect group for you.</p>
+</div>
+</div>
+</section>
+<!-- ABOUT ME -->
+<section id="about" class="max-w-screen-2xl mx-auto px-6 md:px-8 py-20">
+<div class="grid md:grid-cols-12 gap-x-12 items-center">
+<div class="md:col-span-5 mb-10 md:mb-0">
+<div class="relative">
+<img src="assets/images/1.png" alt="Solange Hansen - Founder of Latino Lighthouse"
+class="w-full max-w-md mx-auto md:mx-0 rounded-3xl shadow-2xl border border-slate-100">
+<div class="absolute -bottom-4 -right-4 bg-white border border-slate-100 rounded-2xl px-5 py-3 shadow-lg hidden md:block">
+<div class="flex items-center gap-x-2 text-sm">
+<i class="fa-solid fa-globe text-emerald-600"></i>
+<span class="font-semibold">20+ years teaching • Lawyer</span>
+</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-7">
+<div class="inline-block px-4 py-1.5 bg-emerald-100 text-emerald-700 text-xs font-bold tracking-[2.5px] rounded-3xl mb-4" data-i18n="about_kicker">ABOUT ME</div>
+<h2 data-i18n="about_title" class="text-4xl md:text-5xl font-bold tracking-tighter heading-serif text-slate-900 mb-6">Solange Hansen</h2>
+<p data-i18n="about_p1" class="text-lg text-slate-600 leading-relaxed mb-5">
+I’m Solange, a native Spanish teacher with over 20 years of experience and a lawyer specialized in Argentine residency and citizenship. I founded Latino Lighthouse to create a warm, professional space where expats, digital nomads and professionals can finally speak Spanish with confidence.
+</p>
+<p data-i18n="about_p2" class="text-lg text-slate-600 leading-relaxed">
+I believe in full immersion from day one, real conversations, and a strong sense of community. Whether you want to live, work or travel in Spanish, I’m here to guide you.
+</p>
+</div>
+</div>
+</section>
+<!-- TEAM -->
+<section id="team" class="bg-slate-50 border-t border-slate-100 py-16">
+<div class="max-w-screen-2xl mx-auto px-6 md:px-8">
+<div class="text-center mb-12">
+<div class="inline-block px-4 py-1.5 bg-violet-100 text-violet-700 text-xs font-bold tracking-[2.5px] rounded-3xl mb-4">OUR TEACHERS</div>
+<h2 class="text-4xl md:text-5xl font-bold tracking-tighter heading-serif text-slate-900">Qualified Native Teachers</h2>
+<p class="mt-4 max-w-2xl mx-auto text-lg text-slate-600">A small, dedicated team of professional educators who love teaching Spanish.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+<div class="teacher-card bg-white border border-slate-200 rounded-3xl overflow-hidden text-center p-6">
+<img src="assets/images/1.png" alt="Solange Hansen" class="w-32 h-32 mx-auto rounded-full object-cover mb-4 border-4 border-emerald-100">
+<h4 class="font-bold text-lg">Solange Hansen</h4>
+<p class="text-sm text-slate-500 mt-1">Founder • Native Teacher • Lawyer</p>
+</div>
+<div class="teacher-card bg-white border border-slate-200 rounded-3xl overflow-hidden text-center p-6">
+<img src="assets/images/Ricardo-250.png" alt="Ricardo" class="w-32 h-32 mx-auto rounded-full object-cover mb-4 border-4 border-emerald-100">
+<h4 class="font-bold text-lg">Ricardo</h4>
+<p class="text-sm text-slate-500 mt-1">Argentine Spanish • Tango & Music</p>
+</div>
+<div class="teacher-card bg-white border border-slate-200 rounded-3xl overflow-hidden text-center p-6">
+<img src="assets/images/Euge-250.png" alt="Euge" class="w-32 h-32 mx-auto rounded-full object-cover mb-4 border-4 border-emerald-100">
+<h4 class="font-bold text-lg">Euge</h4>
+<p class="text-sm text-slate-500 mt-1">Conversation & Culture</p>
+</div>
+<div class="teacher-card bg-white border border-slate-200 rounded-3xl overflow-hidden text-center p-6">
+<img src="assets/images/Laura-mejor-688.jpg" alt="Laura" class="w-32 h-32 mx-auto rounded-full object-cover mb-4 border-4 border-emerald-100">
+<h4 class="font-bold text-lg">Laura</h4>
+<p class="text-sm text-slate-500 mt-1">Grammar & Immersion</p>
+</div>
+<div class="teacher-card bg-white border border-slate-200 rounded-3xl overflow-hidden text-center p-6">
+<img src="assets/images/Flor-mejorada.jpg" alt="Florencia" class="w-32 h-32 mx-auto rounded-full object-cover mb-4 border-4 border-emerald-100">
+<h4 class="font-bold text-lg">Florencia</h4>
+<p class="text-sm text-slate-500 mt-1">Wellness & Mindfulness</p>
+</div>
+</div>
+</div>
+</section>
+<!-- LEVEL TEST -->
+<section id="test" class="max-w-screen-2xl mx-auto px-6 md:px-8 py-20">
+<div class="max-w-3xl mx-auto bg-white border border-slate-200 rounded-3xl shadow-xl overflow-hidden">
+<div class="bg-gradient-to-r from-[#1B691E] to-emerald-700 px-8 py-10 text-center text-white">
+<h2 class="text-3xl md:text-4xl font-bold tracking-tighter mb-3">Free Spanish Level Test</h2>
+<p class="text-emerald-100 text-lg">Discover your level in under 5 minutes. No registration required.</p>
+</div>
+<div class="p-8 md:p-12 text-center">
+<button onclick="startQuiz()"
+class="inline-flex items-center gap-x-3 bg-[#1B691E] hover:bg-emerald-800 text-white font-semibold px-10 py-4 rounded-2xl text-lg shadow-lg transition-all active:scale-[0.98]">
+<span>Start the test now</span>
+<i class="fa-solid fa-arrow-right"></i>
+</button>
+<div class="text-center mt-5 text-xs text-slate-500 flex items-center justify-center gap-x-2">
+<i class="fa-solid fa-shield-halved"></i>
+<span>100% free • No registration required • Designed by Solange Hansen</span>
+</div>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="bg-slate-900 text-slate-300 py-12">
+<div class="max-w-screen-2xl mx-auto px-6 md:px-8 text-center">
+<div class="flex items-center justify-center gap-x-3 mb-4">
+<div class="w-10 h-10 bg-gradient-to-br from-[#EA1E1D] via-[#8E44AD] to-[#1B691E] rounded-2xl flex items-center justify-center">
+<i class="fa-solid fa-lightbulb text-white text-2xl"></i>
+</div>
+<span class="font-bold text-xl text-white">Latino Lighthouse</span>
+</div>
+<p class="text-sm mb-6">Spanish Conversation Club for Expats, Digital Nomads & Professionals</p>
+<div class="flex justify-center gap-x-6 text-sm">
+<a href="#courses" class="hover:text-white">Courses</a>
+<a href="#about" class="hover:text-white">About</a>
+<a href="#team" class="hover:text-white">Teachers</a>
+<a href="#test" class="hover:text-white">Level Test</a>
+</div>
+<p class="text-xs text-slate-500 mt-8">© 2026 Latino Lighthouse • Solange Hansen</p>
+</div>
+</footer>
+<script>
+// Language switcher placeholder (implement as needed)
+function switchLanguage(lang) {
+document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+document.getElementById('btn-' + lang).classList.add('active');
+// Add your translation logic here
+}
+function toggleMobileMenu() {
+// Mobile menu toggle logic
+alert('Mobile menu – implement as needed');
+}
+function startQuiz() {
+alert('Quiz starts here – connect your quiz logic');
+}
+// Navbar scroll effect
+window.addEventListener('scroll', () => {
+const navbar = document.getElementById('navbar');
+if (window.scrollY > 20) {
+navbar.classList.add('nav-scrolled');
+} else {
+navbar.classList.remove('nav-scrolled');
+}
+});
+document.addEventListener("DOMContentLoaded", function() {
+// Any init code
+});
+</script>
+</body>
+</html>
